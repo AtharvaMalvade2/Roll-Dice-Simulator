@@ -6,10 +6,8 @@ A simple and interactive web-based Dice Rolling Simulator built using **HTML**, 
 
 ## 🌐 Live Demo
 
-## 🌐 Live Demo
-
 <p align="center">
-  <a href="https://atharvamalvade2.github.io/Roll-Dice-Simulator/">
+  <a href="https://atharvamalvade2.github.io/Roll-Dice-Simulator/" target="_blank">
     <img src="https://img.shields.io/badge/🎲%20Play%20Dice%20Simulator-Live%20Now-blue?style=for-the-badge&logo=github" />
   </a>
 </p>
